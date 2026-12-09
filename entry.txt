@@ -1,0 +1,1 @@
+I removed the feature flag because nobody was using it — except the billing service, which is now using it very loudly.
